@@ -1,0 +1,11 @@
+{
+  "firstName": "Automation",
+  "lastName": "Student",
+  "email": "automation.student@example.test",
+  "telephone": "9876543210",
+  "address": "100 Test Avenue",
+  "city": "Kottayam",
+  "region": "Kerala",
+  "postalCode": "686001",
+  "country": "India"
+}

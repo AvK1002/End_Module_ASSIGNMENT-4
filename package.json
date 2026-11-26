@@ -1,0 +1,30 @@
+{
+  "name": "module-end-assignment-4-playwright",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "q1": "playwright test q1-ecommerce/tests --project=chromium",
+    "q1:headed": "playwright test q1-ecommerce/tests --project=chromium --headed",
+    "q2": "playwright test q2-faker/tests --project=chromium",
+    "q2:headed": "playwright test q2-faker/tests --project=chromium --headed",
+    "q1q2": "playwright test q1-ecommerce/tests q2-faker/tests --project=chromium",
+    "q1q2:headed": "playwright test q1-ecommerce/tests q2-faker/tests --project=chromium --headed",
+    "cucumber": "cucumber-js q3-cucumber/features --require-module esm --import q3-cucumber/step-definitions/**/*.js --import q3-cucumber/support/**/*.js --format progress --format html:q3-cucumber/artifacts/reports/cucumber-report.html",
+    "cucumber:registration": "npm run cucumber -- --tags @Registration",
+    "cucumber:login": "npm run cucumber -- --tags @Login",
+    "cucumber:wishlist": "npm run cucumber -- --tags @Wishlist",
+    "cucumber:email": "npm run cucumber -- --tags @EmailFriend",
+    "cucumber:reg-login": "npm run cucumber -- --tags \"@Registration or @Login\"",
+    "cucumber:parallel": "cucumber-js q3-cucumber/features --require-module esm --import q3-cucumber/step-definitions/**/*.js --import q3-cucumber/support/**/*.js --parallel 2 --format progress --format html:q3-cucumber/artifacts/reports/cucumber-report-parallel.html",
+    "report": "playwright show-report",
+    "pw:install": "playwright install chromium"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.0.0",
+    "@faker-js/faker": "^10.0.0",
+    "@playwright/test": "^1.59.0",
+    "esm": "^3.2.25",
+    "xlsx": "^0.18.5"
+  }
+}

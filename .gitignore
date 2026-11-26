@@ -1,0 +1,7 @@
+node_modules/
+playwright-report/
+test-results/
+q3-cucumber/artifacts/screenshots/*.png
+q3-cucumber/artifacts/reports/*.html
+.env
+.DS_Store
