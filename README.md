@@ -10,7 +10,7 @@ End-to-end UI test automation suite built with **Playwright (JavaScript)**, **Pa
 | :--- | :--- | :--- |
 | **Q1: E-Commerce Flow** | [Automation Test Store](https://automationteststore.com) | Playwright, Page Object Model (POM), Guest Checkout, JSON Test Data |
 | **Q2: Dynamic Form Submission** | [DemoQA Practice Form](https://demoqa.com) | Playwright, `@faker-js/faker` Dynamic Data Generation, POM |
-| **Q3: Cucumber BDD Framework** | [Demo Web Shop](https://tricentis.com) | `@cucumber/cucumber`, Gherkin Features, Excel Data (`xlsx`), Tags, Parallel Execution, HTML Reports |
+| **Q3: Cucumber BDD Framework** | [Demo Web Shop](https://demowebshop.tricentis.com) | `@cucumber/cucumber`, Gherkin Features, Excel Data (`xlsx`), Tags, Parallel Execution, HTML Reports |
 
 ---
 
