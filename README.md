@@ -35,6 +35,7 @@ Module_End_Assignment4/
 │   ├── utils/                     # excel.js, user.js
 │   ├── artifacts/                 # HTML reports & test execution screenshots
 │   └── cucumber.cjs               # Cucumber profiles & configuration
+├── screenshots/                   # Terminal execution screenshots for Q1, Q2, and Q3
 ├── package.json                   # Project dependencies & scripts
 ├── playwright.config.js           # Global Playwright configuration
 └── README.md                      # Setup & execution documentation
@@ -98,8 +99,26 @@ npx cucumber-js --config cucumber.cjs --profile parallel
 
 ---
 
-## 📊 Reports & Execution Evidence
+## 🖥️ Terminal Execution Evidence
+
+### Question 1: E-Commerce Automation (`q1-ecommerce`)
+
+<img width="1252" height="877" alt="image" src="https://github.com/user-attachments/assets/f7c83e35-9d83-4ab5-9eaf-829c6e789fe8" />
+
+### Question 2: Practice Form with Faker (`q2-faker`)
+
+<img width="1277" height="912" alt="image" src="https://github.com/user-attachments/assets/8003be46-5f33-4159-a553-30847196d59c" />
+
+### Question 3: Cucumber BDD Framework (`q3-cucumber`)
+
+
+<img width="1217" height="825" alt="image" src="https://github.com/user-attachments/assets/70a17d12-20e5-4f8f-a4ae-0b43a4b6271a" />
+
+
+---
+
+## 📊 Reports & Artifacts
 
 * **Playwright HTML Report**: `playwright-report/index.html` (view via `npx playwright show-report`)
 * **Cucumber HTML Report**: `q3-cucumber/artifacts/reports/cucumber-report.html`
-* **Execution Screenshots**: Automatically captured in `q3-cucumber/artifacts/screenshots/` and `test-results/`
+* **Browser Execution Screenshots**: Automatically captured in `q3-cucumber/artifacts/screenshots/` and `test-results/`
